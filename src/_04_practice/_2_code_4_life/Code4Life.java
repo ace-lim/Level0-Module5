@@ -14,19 +14,32 @@ public class Code4Life {
 	 * If you are not sure, ask your teacher 
 	 * *****************/
 	static boolean canPlaySounds = true;
+	public static void main(String[] args) {
+		
 	
 	
 	// 1. Ask the user how many hours they spent coding this week.
-
+	String code=JOptionPane.showInputDialog("how many hours have you coded");
+	int hours=Integer.parseInt(code);
 	// 2. If it is less than or equal to 2, tell them to stop watching YouTube and
 	// write code instead.
-
+	if (hours<=2) {
+		JOptionPane.showMessageDialog(null, "luke get off your lazy ah and code");
+	}
+	
 	// 3. If it is greater than or equal to 3 AND less than or equal to 5, tell them
 	// they're a Code Ninja
-
+	if (hours>=3&&hours<=5) {
+		JOptionPane.showMessageDialog(null, "luke you are actually a coder good job");
+	}
 	// 4. If it is more than 5, call the playBatmanTheme  method, then 
 	//    call the displayBatman method.
-
+	if (hours>5) {
+		playBatmanTheme();
+		displayBatman();
+		}
+	}
+	
 
 
 	
